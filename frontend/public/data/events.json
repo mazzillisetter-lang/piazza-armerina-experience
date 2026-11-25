@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-19T10:26:16Z",
-  "verifiedAt": "2026-11-19",
-  "summary": "Appuntamenti e avvisi verificati nelle fonti comunali. L’ordinanza n. 132 del 17 novembre 2026 conferma il corteo studentesco International Youth Strike del 20 novembre e le modifiche alla viabilità lungo il percorso.",
+  "updatedAt": "2026-11-25T11:09:34Z",
+  "verifiedAt": "2026-11-25",
+  "summary": "Appuntamenti e avvisi verificati nelle fonti comunali. Aggiunte le processioni di Santa Barbara del 4 dicembre e dell’Immacolata dell’8 dicembre 2026, con partenze, percorsi e disposizioni sulla viabilità confermati dalle ordinanze n. 136 e 137.",
   "sources": [
     {
       "label": "Comune · Calendario eventi",
@@ -65,6 +65,56 @@
           "url": "https://servizi.comune.piazzaarmerina.en.it/zf/index.php/atti-amministrativi/ordinanze/dettaglio/atto/GTVRZeUU1TT0-H",
           "publishedAt": "2026-11-17",
           "checkedAt": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04-processione-santa-barbara",
+      "title": "Processione di Santa Barbara",
+      "description": "Partenza alle 18:30 dalla chiesa di Santa Maria d’Itria. Percorso per via Itria, Piazza Regione Siciliana, via Salvatore Principato, via Roma, Piazza Garibaldi, via Umberto, via Barone Camerata, via Santo Stefano e Piazza Gen. Litterio Villari, con breve sosta e benedizione. Ritorno per via Garibaldi, via Marconi, Piazza Garibaldi e via Itria.",
+      "startDate": "2026-12-04",
+      "startTime": "18:30",
+      "location": "Chiesa di Santa Maria d’Itria e vie del centro storico",
+      "transport": "Il 4 dicembre, dalle 17:30 alle 22:00, l’ordinanza prevede lungo il percorso divieti di sosta con rimozione e di transito per il tempo necessario al passaggio. Sosta vietata anche in Piazza Gen. Cascino, civici 3–7, nell’area riservata ai mezzi di pubblica utilità per la benedizione. Possibili ulteriori disposizioni sul posto della Polizia Locale.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "endDate": null,
+      "endTime": null,
+      "ticketsText": null,
+      "accessibility": null,
+      "notice": null,
+      "updatedAt": "2026-11-25T11:09:34Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Ordinanza di Polizia Locale n. 136 del 23 novembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/zf/index.php/atti-amministrativi/ordinanze/dettaglio/atto/GTVRZekU1ST0-H",
+          "publishedAt": "2026-11-23",
+          "checkedAt": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-processione-immacolata",
+      "title": "Processione dell’Immacolata",
+      "description": "Uscita alle 17:00 dalla Basilica Cattedrale. Il percorso attraversa il quartiere Monte, via Floresta, via Vittorio Emanuele, Piazza Garibaldi, via Umberto, Piazza Paladino, via Seminario, via La Bella, via Cammarata, Piazza Martiri d’Ungheria e Santo Stefano. Prosegue per Piazza Gen. Cascino, via Gen. Ciancio, via B. La Vaccara e via Gen. Muscarà, poi torna verso Piazza Garibaldi, via Cavour, Piano Fedele Calarco e Piazza Cattedrale. Il tracciato completo è nell’ordinanza.",
+      "startDate": "2026-12-08",
+      "startTime": "17:00",
+      "location": "Basilica Cattedrale, centro storico e Piazza Gen. Cascino",
+      "transport": "L’8 dicembre, nella fascia 16:00–22:00, sono previsti lungo il percorso divieti di sosta con rimozione e di transito per il tempo necessario al passaggio della processione. La Polizia Locale può disporre sul posto ulteriori divieti o sensi unici.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "endDate": null,
+      "endTime": null,
+      "ticketsText": null,
+      "accessibility": null,
+      "notice": null,
+      "updatedAt": "2026-11-25T11:09:34Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Ordinanza di Polizia Locale n. 137 del 23 novembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/zf/index.php/atti-amministrativi/ordinanze/dettaglio/atto/GTVRZekU1TT0-H",
+          "publishedAt": "2026-11-23",
+          "checkedAt": "2026-11-25"
         }
       ]
     }
