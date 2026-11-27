@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25T11:09:34Z",
-  "verifiedAt": "2026-11-25",
-  "summary": "Appuntamenti e avvisi verificati nelle fonti comunali. Aggiunte le processioni di Santa Barbara del 4 dicembre e dell’Immacolata dell’8 dicembre 2026, con partenze, percorsi e disposizioni sulla viabilità confermati dalle ordinanze n. 136 e 137.",
+  "updatedAt": "2026-11-27T10:31:42Z",
+  "verifiedAt": "2026-11-27",
+  "summary": "Appuntamenti e avvisi verificati nelle fonti comunali. Aggiunta la processione di Santa Lucia del 13 dicembre 2026, con orari, percorso, disposizioni sulla viabilità e indicazioni sulla pavimentazione tratte dall’ordinanza n. 139 e dal nulla osta n. 311.",
   "sources": [
     {
       "label": "Comune · Calendario eventi",
@@ -115,6 +115,37 @@
           "url": "https://servizi.comune.piazzaarmerina.en.it/zf/index.php/atti-amministrativi/ordinanze/dettaglio/atto/GTVRZekU1TT0-H",
           "publishedAt": "2026-11-23",
           "checkedAt": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-processione-santa-lucia",
+      "title": "Processione di Santa Lucia",
+      "description": "Partenza alle 17:00 dalla chiesa di Santa Lucia. Il percorso attraversa Piazza Regione Siciliana, via Salvatore Principato, via Roma, Piazza Garibaldi, via Cavour e Piazza Cattedrale, prosegue nel quartiere Monte e torna per via Floresta e via Vittorio Emanuele. Raggiunge poi Santo Stefano e Piazza Gen. Cascino, con rientro per via Garibaldi, via Marconi e via Itria. Il tracciato completo è nell’ordinanza. Il nulla osta autorizza anche uno stand per il rito dedicato alla santa.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-13",
+      "endDate": null,
+      "startTime": "17:00",
+      "endTime": "21:00",
+      "location": "Chiesa di Santa Lucia, Piazza Regione Siciliana e vie del centro storico",
+      "ticketsText": null,
+      "accessibility": "Il nulla osta segnala irregolarità nei tratti in basolato e pietra lavica e prescrive cautela e volontari di sorveglianza lungo il percorso.",
+      "transport": "Il 13 dicembre, nella fascia 15:00–22:00, sono previsti lungo il percorso divieti di sosta con rimozione e di transito per il tempo necessario al passaggio della processione. Possibili ulteriori divieti o sensi unici disposti sul posto dalla Polizia Locale.",
+      "notice": null,
+      "updatedAt": "2026-11-27T10:31:42Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Ordinanza di Polizia Locale n. 139 del 25 novembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/zf/index.php/atti-amministrativi/ordinanze/dettaglio/atto/GTVRZek61VT0-H",
+          "publishedAt": "2026-11-25",
+          "checkedAt": "2026-11-27"
+        },
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 311 del 26 novembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=19982",
+          "publishedAt": "2026-11-26",
+          "checkedAt": "2026-11-27"
         }
       ]
     }
