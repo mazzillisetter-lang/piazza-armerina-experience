@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T10:31:42Z",
-  "verifiedAt": "2026-11-27",
-  "summary": "Appuntamenti e avvisi verificati nelle fonti comunali. Aggiunta la processione di Santa Lucia del 13 dicembre 2026, con orari, percorso, disposizioni sulla viabilità e indicazioni sulla pavimentazione tratte dall’ordinanza n. 139 e dal nulla osta n. 311.",
+  "updatedAt": "2026-12-08T11:12:24Z",
+  "verifiedAt": "2026-12-08",
+  "summary": "Aggiunte le novene natalizie in Piazza Berlinguer del 16–24 dicembre 2026, autorizzate dal Comune. Integrata Santa Lucia con il nulla osta condizionato per l’uso del Campo Sant’Ippolito per i fuochi: orario non comunicato e autorizzazione di pubblica sicurezza richiesta dall’atto.",
   "sources": [
     {
       "label": "Comune · Calendario eventi",
@@ -132,8 +132,8 @@
       "ticketsText": null,
       "accessibility": "Il nulla osta segnala irregolarità nei tratti in basolato e pietra lavica e prescrive cautela e volontari di sorveglianza lungo il percorso.",
       "transport": "Il 13 dicembre, nella fascia 15:00–22:00, sono previsti lungo il percorso divieti di sosta con rimozione e di transito per il tempo necessario al passaggio della processione. Possibili ulteriori divieti o sensi unici disposti sul posto dalla Polizia Locale.",
-      "notice": null,
-      "updatedAt": "2026-11-27T10:31:42Z",
+      "notice": "Il nulla osta n. 319 del 7 dicembre autorizza l’uso del Campo Sportivo Sant’Ippolito per i fuochi del 13 dicembre, subordinandolo all’autorizzazione del Commissariato di P.S. L’atto non comunica l’orario: lo spettacolo pirotecnico resta condizionato a tale autorizzazione.",
+      "updatedAt": "2026-12-08T11:12:24Z",
       "sources": [
         {
           "title": "Comune di Piazza Armerina · Ordinanza di Polizia Locale n. 139 del 25 novembre 2026",
@@ -146,6 +146,237 @@
           "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=19982",
           "publishedAt": "2026-11-26",
           "checkedAt": "2026-11-27"
+        },
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 319 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20084",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-16",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-17",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-18",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-19",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-20",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-21",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-22-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-22",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-23",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-novena-piazza-berlinguer",
+      "title": "Novena natalizia in Piazza Berlinguer",
+      "description": "Il nulla osta comunale autorizza il Comitato Quartiere Castellina allo svolgimento delle novene natalizie in Piazza Berlinguer dal 16 al 24 dicembre 2026. L’atto non indica orari né un programma dettagliato.",
+      "category": "tradizioni",
+      "status": "confirmed",
+      "startDate": "2026-12-24",
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Piazza Berlinguer",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": null,
+      "notice": null,
+      "updatedAt": "2026-12-08T11:12:24Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Nulla osta n. 320 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-08"
         }
       ]
     }
