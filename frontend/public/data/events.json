@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T11:12:24Z",
-  "verifiedAt": "2026-12-08",
-  "summary": "Aggiunte le novene natalizie in Piazza Berlinguer del 16–24 dicembre 2026, autorizzate dal Comune. Integrata Santa Lucia con il nulla osta condizionato per l’uso del Campo Sant’Ippolito per i fuochi: orario non comunicato e autorizzazione di pubblica sicurezza richiesta dall’atto.",
+  "updatedAt": "2026-12-09T10:29:43Z",
+  "verifiedAt": "2026-12-09",
+  "summary": "Segnalata la mostra fotografica «Latitudini d’autore» alla Biblioteca Comunale nell’ordinanza n. 144 del 7 dicembre 2026. Date e orari della mostra non indicati nell’atto; confermata soltanto la riserva dell’area camper in Piazza Berlinguer dall’11 al 13 dicembre. Restano in agenda Santa Lucia e le novene natalizie già documentate.",
   "sources": [
     {
       "label": "Comune · Calendario eventi",
@@ -377,6 +377,31 @@
           "url": "https://servizi.comune.piazzaarmerina.en.it/mc/mc_p_dettaglio.php?id_pubbl=20093",
           "publishedAt": "2026-12-07",
           "checkedAt": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "2026-latitudini-dautore-biblioteca",
+      "title": "Latitudini d’autore · Mostra fotografica",
+      "description": "L’ordinanza comunale n. 144 del 7 dicembre 2026 segnala l’allestimento della mostra di immagini fotografiche «Latitudini d’autore» presso la Biblioteca Comunale, comunicato dal Club Plein Ari Bds. L’atto disciplina il parcheggio dei camper dei partecipanti, ma non specifica date di apertura, orari o programma della mostra.",
+      "category": "cultura",
+      "status": "partial",
+      "startDate": null,
+      "endDate": null,
+      "startTime": null,
+      "endTime": null,
+      "location": "Biblioteca Comunale di Piazza Armerina",
+      "ticketsText": null,
+      "accessibility": null,
+      "transport": "Piazzale Berlinguer – Belvedere Antiche Mura: divieto di sosta con rimozione forzata e area riservata ai camper dei partecipanti dalle 07:00 dell’11 dicembre fino alle 24:00 del 13 dicembre 2026. Possibili ulteriori disposizioni sul posto della Polizia Locale.",
+      "notice": "Le date della riserva del parcheggio non confermano il periodo di apertura della mostra. Date e orari di visita non indicati nell’ordinanza.",
+      "updatedAt": "2026-12-09T10:29:43Z",
+      "sources": [
+        {
+          "title": "Comune di Piazza Armerina · Ordinanza di Polizia Locale n. 144 del 7 dicembre 2026",
+          "url": "https://servizi.comune.piazzaarmerina.en.it/zf/index.php/atti-amministrativi/ordinanze/dettaglio/atto/GTVRZMEU9Yz0-H",
+          "publishedAt": "2026-12-07",
+          "checkedAt": "2026-12-09"
         }
       ]
     }
